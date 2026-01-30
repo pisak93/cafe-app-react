@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+      <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Babel Script -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <title>Coffee App</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+ 
+  
+  
+    <header>
+    <h1 class="ventana">COFFEE APP</h1>
+    <div class="menu">
+        <div class="puntos"></div>
+        <div class="puntos"></div>
+        <div class="puntos"></div>
+    </div>
+</header>
+<main>
+
+    <section id="apertura">
+        <div class="titulo">
+            <h2>Hola,</h2>
+            <p class="nombre">Sebastián</p>
+        </div>
+    </section>
+
+    <section id="novedades">
+        <div class="carrusel">
+            <div class="carrusel-cont">
+                <div class="carrusel-wrapper">
+                    <div class="carrusel-item">
+                        <div class="carrusel-imagen"><img srcset="img/imagen-carrusel.jpg, img/imagen-carrusel@2x.jpg 2x" src="img/imagen-carrusel@2x.jpg" alt="" /></div>
+                        <div class="carrusel-info">
+                            <h4>Conoce nuestra nueva sede</h4>
+                            <p>Ven y visítanos en nuestro nuevo local, ubicado en Chapinero</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="marcadores">
+                <div class="marcador activo"></div>
+                <div class="marcador"></div>
+                <div class="marcador"></div>
+                <div class="marcador"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="promociones">
+        <h3>Promociones</h3>
+        <div class="productos">
+            <div class="productos-wrapper">
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto">
+                        <img srcset="img/bolsa.jpg. img/bolsa@2x.jpg x2" src="img/bolsa@2x.jpg" alt="">
+                    </div>
+                    <div class="info-producto">
+                        <p class="nombre">Café tostado Altomayo molido 450g</p>
+                        <p class="precio">$45.000</p>
+                        <p class="unidad">$100/g</p>
+                    </div>
+                </div>
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto"><img srcset="img/bolsa.jpg. img/bolsa@2x.jpg x2" src="img/bolsa@2x.jpg" alt=""></div>
+                    <div class="info-producto">
+                        <p class="nombre">Café tostado Altomayo molido 450g</p>
+                        <p class="precio">$45.000</p>
+                        <p class="unidad">$100/g</p>
+                    </div>
+                </div>
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto"><img srcset="img/bolsa.jpg. img/bolsa@2x.jpg x2" src="img/bolsa@2x.jpg" alt=""></div>
+                    <div class="info-producto">
+                        <p class="nombre">Café tostado Altomayo molido 450g</p>
+                        <p class="precio">$45.000</p>
+                        <p class="unidad">$100/g</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="metodos">
+        <h3>Métodos</h3>
+        <p class="info-seccion">Conoce y lleva nuestros métodos de extracción para disfrutar en casa</p>
+        <div class="productos">
+            <div class="productos-wrapper">
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto"><img srcset="img/prensa.jpg. img/prensa@2x.jpg x2" src="img/prensa@2x.jpg" alt=""></div>
+                    <div class="info-producto">
+                        <p class="nombre">Prensa francesa Color Negro 500ml</p>
+                        <p class="precio">$52.000</p>
+                        <p class="unidad">1 Unidad</p>
+                    </div>
+                </div>
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto"><img srcset="img/prensa.jpg. img/prensa@2x.jpg x2" src="img/prensa@2x.jpg" alt=""></div>
+                    <div class="info-producto">
+                        <p class="nombre">Prensa francesa Color Negro 500ml</p>
+                        <p class="precio">$52.000</p>
+                        <p class="unidad">1 Unidad</p>
+                    </div>
+                </div>
+                <div class="producto-item">
+                    <div class="agregar">+</div>
+                    <div class="imagen-producto"><img srcset="img/prensa.jpg. img/prensa@2x.jpg x2" src="img/prensa@2x.jpg" alt=""></div>
+                    <div class="info-producto">
+                        <p class="nombre">Prensa francesa Color Negro 500ml</p>
+                        <p class="precio">$52.000</p>
+                        <p class="unidad">1 Unidad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-dia">
+        <h3>Menú del día</h3>
+        <p class="info-seccion">Prueba nuestros deliciosos desayunos y acompáñalos con una tasa de tu café favorito</p>
+
+        <div class="categorias">
+            <div class="categoria-item">
+                <div class="imagen-categoria">
+                    <img srcset="img/cafe.jpg, img/cafe@2x.jpg 2x" src="img/cafe@2x.jpg" alt="">
+                </div>
+                <div class="nombre-categoria">Cafés</div>
+            </div>
+
+            <div class="categoria-item">
+                <div class="imagen-categoria">
+                    <img srcset="img/postres.jpg, img/postres@2x.jpg 2x" src="img/postres@2x.jpg" alt="">
+                </div>
+                <div class="nombre-categoria">Postres</div>
+            </div>
+
+            <div class="categoria-item">
+                <div class="imagen-categoria">
+                    <img srcset="img/sodas.jpg, img/sodas@2x.jpg 2x" src="img/sodas@2x.jpg" alt="">
+                </div>
+                <div class="nombre-categoria">Sodas</div>
+            </div>
+
+            <div class="categoria-item">
+                <div class="imagen-categoria">
+                    <img srcset="img/desayunos.jpg, img/desayunos@2x.jpg 2x" src="img/desayunos@2x.jpg" alt="">
+                </div>
+                <div class="nombre-categoria">Desayunos</div>
+            </div>
+        </div>
+    </section>
+
+
+
+</main>
+    <footer>
+        <nav>
+            <ul>
+                <li class="menu-item"><img src="img/coffee.svg" alt=""></li>
+                <li class="menu-item"><img src="img/home.svg" alt=""></li>
+                <li class="menu-item"><img src="img/shop.svg" alt=""></li>
+            </ul>
+        </nav>
+    </footer>
+
+
+
+
+
+ <div id="app"></div>
+  
+
+   <script type="text/babel" src="producto.jsx"></script>
+   <script type="text/babel" src="promociones.jsx"></script>
+    <script type="text/babel" src="carrusel.jsx"></script>
+    <script type="text/babel" src="app.jsx"></script>
+    </script>
+</body>
+</html>
+
+
+
+
